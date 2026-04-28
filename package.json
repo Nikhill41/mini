@@ -1,0 +1,9 @@
+{
+  "name": "fitall-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node \"all fit backend/models/server.js\"",
+    "postinstall": "cd \"all fit backend\" && npm install"
+  }
+}
